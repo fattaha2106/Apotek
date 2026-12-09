@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda | Apotek Anugerah Husada</title>
+  <script src="js/cart.js" defer></script>
+</head>
+<body class="home-page" bgcolor="#e8eeee">
+  <table class="home-shell" width="96%" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff">
+    <tr>
+      <td>
+        <table class="home-nav" width="100%" border="0" cellpadding="14" cellspacing="0" bgcolor="#ffffff">
+          <tr>
+            <td width="38%">
+              <a href="beranda.html"><font color="#258469"><b>&#127807; Apotek<br>&nbsp;&nbsp;&nbsp;Anugerah Husada</b></font></a>
+            </td>
+            <td align="right"><nav class="site-nav" aria-label="Navigasi utama">
+              <a href="beranda.html" aria-current="page">Beranda</a>
+              <a href="produk.html">Kategori</a>
+              <a href="unggah-resep.html">Unggah Resep</a>
+              <a href="keranjang.html">&#128722; Keranjang</a>
+              <a href="login.html">Login</a>
+            </nav></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <table class="home-hero" width="94%" align="center" border="0" cellpadding="22" cellspacing="8" bgcolor="#edf8f4">
+          <tr>
+            <td width="58%" valign="middle">
+              <h1>Solusi Kesehatan Anda,<br>Diantar Sampai Depan Pintu</h1><p class="static-note">Tambahkan produk ke keranjang untuk melihat ringkasan belanja.</p>
+              <form action="produk.html" method="get">
+                <input type="search" name="q" size="36" placeholder="Cari Obat &amp; Suplemen" aria-label="Cari obat dan suplemen" required>
+                <button type="submit" aria-label="Cari">&#128269;</button>
+              </form>
+            </td>
+            <td width="42%" align="center" valign="middle" bgcolor="#e2f5ed">
+              <p><img src="gambar/login/kasir.jpg" alt="Foto utama Apotek Anugerah Husada" width="250"></p>
+              <p><font color="#39876e"><b>Apotek Anugerah Husada</b></font></p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <table class="home-categories" width="94%" align="center" border="0" cellpadding="14" cellspacing="8">
+          <tr>
+            <td colspan="4" align="center">
+              <a href="kategori-obat-antibiotik.html">Obat Antibiotik</a>
+              <a href="kategori-obat-antiseptik.html">Obat Antiseptik</a>
+              <a href="kategori-obat-batuk.html">Obat Batuk</a>
+              <a href="kategori-obat-pencernaan.html">Obat Pencernaan</a>
+              <a href="kategori-obat-pereda-nyeri.html">Obat Pereda Nyeri</a>
+              <a href="kategori-vitamin.html">Vitamin</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <table class="home-products" width="94%" align="center" border="0" cellpadding="10" cellspacing="8">
+          <tr><td colspan="4"><h2>Produk Unggulan</h2></td></tr>
+          <!-- Simpan gambar produk di folder gambar/produk dengan nama file yang sama seperti pada src di bawah. -->
+          <tr>
+            <td width="25%" valign="top">
+              <table width="100%" border="1" bordercolor="#e3e9e7" cellpadding="8" cellspacing="0" bgcolor="#ffffff">
+                <tr><td align="center" height="120" bgcolor="#fffdfd"><img src="gambar/produk/obat_pereda_nyeri/panadol.jpg" alt="Gambar produk Panadol" width="140"></td></tr>
+                <tr><td><b>Panadol</b><br><font color="#39876e">Rp 10.000</font><br><div class="product-detail-control">
+  <input class="product-detail-toggle" type="checkbox" id="detail-panadol">
+  <label class="product-detail-trigger" for="detail-panadol">Detail</label>
+  <div class="product-detail-modal">
+    <label class="product-detail-modal__backdrop" for="detail-panadol" aria-label="Tutup detail Panadol"></label>
+    <section class="product-detail-modal__panel" role="dialog" aria-modal="true" aria-labelledby="product-title-panadol">
+      <label class="product-detail-modal__close" for="detail-panadol" aria-label="Tutup detail">&times;</label>
+      <div class="product-detail-modal__image"><img src="gambar/produk/obat_pereda_nyeri/panadol.jpg" alt="Foto produk Panadol"></div>
+      <div class="product-detail-modal__content">
+        <p class="product-detail-modal__eyebrow">Detail Produk</p>
+        <h2 id="product-title-panadol">Panadol</h2>
+        <p class="product-detail-modal__price">Rp 10.000</p>
+        <p class="product-detail-modal__stock">Stok Tersedia: 30 unit</p>
+        <div class="product-detail-tabs">
+          <input class="product-detail-tab-description" type="radio" id="product-description-panadol" name="product-tabs-panadol" checked>
+          <label for="product-description-panadol">Deskripsi</label>
+          <input class="product-detail-tab-instructions" type="radio" id="product-instructions-panadol" name="product-tabs-panadol">
+          <label for="product-instructions-panadol">Aturan Pakai</label>
+          <input class="product-detail-tab-warning" type="radio" id="product-warning-panadol" name="product-tabs-panadol">
+          <label for="product-warning-panadol">Peringatan Keamanan</label>
+          <div class="product-detail-tabs__panels">
+            <section class="product-detail-panel-description"><h3>Deskripsi</h3><p>Panadol mengandung parasetamol untuk membantu meredakan nyeri dan demam. Ikuti petunjuk pada kemasan.</p><p>Kategori: Obat Pereda Nyeri</p><p>Bentuk fisik: Tablet (dus)</p></section>
+            <section class="product-detail-panel-instructions"><h3>Aturan Pakai</h3><p>Ikuti petunjuk pada kemasan atau resep. Tanyakan kepada dokter atau apoteker jika aturan pakai belum jelas.</p></section>
+            <section class="product-detail-panel-warning"><h3>Peringatan Keamanan</h3><p>Baca informasi pada kemasan dan periksa tanggal kedaluwarsa. Konsultasikan kepada dokter atau apoteker jika ragu mengenai keamanan obat ini.</p></section>
+          </div>
+        </div>
+        <button class="cart-add" type="button" data-add-product="panadol">Tambah ke Keranjang</button>
+      </div>
+    </section>
+  </div>
+</div><br><button class="cart-add" type="button" data-add-product="panadol">Tambah ke Keranjang</button></td></tr>
+              </table>
+            </td>
+            <td width="25%" valign="top">
+              <table width="100%" border="1" bordercolor="#e3e9e7" cellpadding="8" cellspacing="0" bgcolor="#ffffff">
+                <tr><td align="center" height="120" bgcolor="#fffdfd"><img src="gambar/produk/obat_batuk/komix.jpg" alt="Gambar produk Komix" width="140"></td></tr>
+                <tr><td><b>Komix</b><br><font color="#39876e">Rp 2.000</font><br><div class="product-detail-control">
+  <input class="product-detail-toggle" type="checkbox" id="detail-komix">
+  <label class="product-detail-trigger" for="detail-komix">Detail</label>
+  <div class="product-detail-modal">
+    <label class="product-detail-modal__backdrop" for="detail-komix" aria-label="Tutup detail Komix"></label>
+    <section class="product-detail-modal__panel" role="dialog" aria-modal="true" aria-labelledby="product-title-komix">
+      <label class="product-detail-modal__close" for="detail-komix" aria-label="Tutup detail">&times;</label>
+      <div class="product-detail-modal__image"><img src="gambar/produk/obat_batuk/komix.jpg" alt="Foto produk Komix"></div>
+      <div class="product-detail-modal__content">
+        <p class="product-detail-modal__eyebrow">Detail Produk</p>
+        <h2 id="product-title-komix">Komix</h2>
+        <p class="product-detail-modal__price">Rp 2.000</p>
+        <p class="product-detail-modal__stock">Stok Tersedia: 30 unit</p>
+        <div class="product-detail-tabs">
+          <input class="product-detail-tab-description" type="radio" id="product-description-komix" name="product-tabs-komix" checked>
+          <label for="product-description-komix">Deskripsi</label>
+          <input class="product-detail-tab-instructions" type="radio" id="product-instructions-komix" name="product-tabs-komix">
+          <label for="product-instructions-komix">Aturan Pakai</label>
+          <input class="product-detail-tab-warning" type="radio" id="product-warning-komix" name="product-tabs-komix">
+          <label for="product-warning-komix">Peringatan Keamanan</label>
+          <div class="product-detail-tabs__panels">
+            <section class="product-detail-panel-description"><h3>Deskripsi</h3><p>Obat batuk dan pilek dalam bentuk cair kemasan sachet.</p><p>Kategori: Obat Batuk</p><p>Bentuk fisik: Cairan obat batuk (sachet)</p></section>
+            <section class="product-detail-panel-instructions"><h3>Aturan Pakai</h3><p>Ikuti petunjuk pada kemasan atau resep. Tanyakan kepada dokter atau apoteker jika aturan pakai belum jelas.</p></section>
+            <section class="product-detail-panel-warning"><h3>Peringatan Keamanan</h3><p>Baca informasi pada kemasan dan periksa tanggal kedaluwarsa. Konsultasikan kepada dokter atau apoteker jika ragu mengenai keamanan obat ini.</p></section>
+          </div>
+        </div>
+        <button class="cart-add" type="button" data-add-product="komix">Tambah ke Keranjang</button>
+      </div>
+    </section>
+  </div>
+</div><br><button class="cart-add" type="button" data-add-product="komix">Tambah ke Keranjang</button></td></tr>
+              </table>
+            </td>
+            <td width="25%" valign="top">
+              <table width="100%" border="1" bordercolor="#e3e9e7" cellpadding="8" cellspacing="0" bgcolor="#ffffff">
+                <tr><td align="center" height="120" bgcolor="#fffdfd"><img src="gambar/produk/obat_pereda_nyeri/ibuprofen.jpg" alt="Gambar produk ibuprofen" width="140"></td></tr>
+                <tr><td><b>ibuprofen</b><br><font color="#39876e">Rp 10.000</font><br><div class="product-detail-control">
+  <input class="product-detail-toggle" type="checkbox" id="detail-ibuprofen">
+  <label class="product-detail-trigger" for="detail-ibuprofen">Detail</label>
+  <div class="product-detail-modal">
+    <label class="product-detail-modal__backdrop" for="detail-ibuprofen" aria-label="Tutup detail Ibuprofen"></label>
+    <section class="product-detail-modal__panel" role="dialog" aria-modal="true" aria-labelledby="product-title-ibuprofen">
+      <label class="product-detail-modal__close" for="detail-ibuprofen" aria-label="Tutup detail">&times;</label>
+      <div class="product-detail-modal__image"><img src="gambar/produk/obat_pereda_nyeri/ibuprofen.jpg" alt="Foto produk Ibuprofen"></div>
+      <div class="product-detail-modal__content">
+        <p class="product-detail-modal__eyebrow">Detail Produk</p>
+        <h2 id="product-title-ibuprofen">Ibuprofen</h2>
+        <p class="product-detail-modal__price">Rp 10.000</p>
+        <p class="product-detail-modal__stock">Stok Tersedia: 30 unit</p>
+        <div class="product-detail-tabs">
+          <input class="product-detail-tab-description" type="radio" id="product-description-ibuprofen" name="product-tabs-ibuprofen" checked>
+          <label for="product-description-ibuprofen">Deskripsi</label>
+          <input class="product-detail-tab-instructions" type="radio" id="product-instructions-ibuprofen" name="product-tabs-ibuprofen">
+          <label for="product-instructions-ibuprofen">Aturan Pakai</label>
+          <input class="product-detail-tab-warning" type="radio" id="product-warning-ibuprofen" name="product-tabs-ibuprofen">
+          <label for="product-warning-ibuprofen">Peringatan Keamanan</label>
+          <div class="product-detail-tabs__panels">
+            <section class="product-detail-panel-description"><h3>Deskripsi</h3><p>Obat golongan antiinflamasi nonsteroid (AINS) untuk meredakan nyeri dan demam. Gunakan sesuai petunjuk kemasan atau arahan tenaga kesehatan.</p><p>Kategori: Obat Pereda Nyeri</p><p>Bentuk fisik: Tablet salut selaput (strip)</p></section>
+            <section class="product-detail-panel-instructions"><h3>Aturan Pakai</h3><p>Ikuti petunjuk pada kemasan atau resep. Tanyakan kepada dokter atau apoteker jika aturan pakai belum jelas.</p></section>
+            <section class="product-detail-panel-warning"><h3>Peringatan Keamanan</h3><p>Baca informasi pada kemasan dan periksa tanggal kedaluwarsa. Konsultasikan kepada dokter atau apoteker jika ragu mengenai keamanan obat ini.</p></section>
+          </div>
+        </div>
+        <button class="cart-add" type="button" data-add-product="ibuprofen">Tambah ke Keranjang</button>
+      </div>
+    </section>
+  </div>
+</div><br><button class="cart-add" type="button" data-add-product="ibuprofen">Tambah ke Keranjang</button></td></tr>
+              </table>
+            </td>
+            <td width="25%" valign="top">
+              <table width="100%" border="1" bordercolor="#e3e9e7" cellpadding="8" cellspacing="0" bgcolor="#ffffff">
+                <tr><td align="center" height="120" bgcolor="#fffdfd"><img src="gambar/produk/vitamin/vitaminc.jpg" alt="Gambar produk Vitamin C" width="140"></td></tr>
+                <tr><td><b>Vitamin C</b><br><font color="#39876e">Rp 10.000</font><br><div class="product-detail-control">
+  <input class="product-detail-toggle" type="checkbox" id="detail-vitamin-c">
+  <label class="product-detail-trigger" for="detail-vitamin-c">Detail</label>
+  <div class="product-detail-modal">
+    <label class="product-detail-modal__backdrop" for="detail-vitamin-c" aria-label="Tutup detail Vitamin C"></label>
+    <section class="product-detail-modal__panel" role="dialog" aria-modal="true" aria-labelledby="product-title-vitamin-c">
+      <label class="product-detail-modal__close" for="detail-vitamin-c" aria-label="Tutup detail">&times;</label>
+      <div class="product-detail-modal__image"><img src="gambar/produk/vitamin/vitaminc.jpg" alt="Foto produk Vitamin C"></div>
+      <div class="product-detail-modal__content">
+        <p class="product-detail-modal__eyebrow">Detail Produk</p>
+        <h2 id="product-title-vitamin-c">Vitamin C</h2>
+        <p class="product-detail-modal__price">Rp 10.000</p>
+        <p class="product-detail-modal__stock">Stok Tersedia: 30 unit</p>
+        <div class="product-detail-tabs">
+          <input class="product-detail-tab-description" type="radio" id="product-description-vitamin-c" name="product-tabs-vitamin-c" checked>
+          <label for="product-description-vitamin-c">Deskripsi</label>
+          <input class="product-detail-tab-instructions" type="radio" id="product-instructions-vitamin-c" name="product-tabs-vitamin-c">
+          <label for="product-instructions-vitamin-c">Aturan Pakai</label>
+          <input class="product-detail-tab-warning" type="radio" id="product-warning-vitamin-c" name="product-tabs-vitamin-c">
+          <label for="product-warning-vitamin-c">Peringatan Keamanan</label>
+          <div class="product-detail-tabs__panels">
+            <section class="product-detail-panel-description"><h3>Deskripsi</h3><p>Suplemen vitamin C dalam bentuk tablet. Ikuti petunjuk pada kemasan.</p><p>Kategori: Vitamin</p><p>Bentuk fisik: Tablet</p></section>
+            <section class="product-detail-panel-instructions"><h3>Aturan Pakai</h3><p>Ikuti petunjuk pada kemasan atau resep. Tanyakan kepada dokter atau apoteker jika aturan pakai belum jelas.</p></section>
+            <section class="product-detail-panel-warning"><h3>Peringatan Keamanan</h3><p>Baca informasi pada kemasan dan periksa tanggal kedaluwarsa. Konsultasikan kepada dokter atau apoteker jika ragu mengenai keamanan obat ini.</p></section>
+          </div>
+        </div>
+        <button class="cart-add" type="button" data-add-product="vitamin-c">Tambah ke Keranjang</button>
+      </div>
+    </section>
+  </div>
+</div><br><button class="cart-add" type="button" data-add-product="vitamin-c">Tambah ke Keranjang</button></td></tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <table class="home-footer" width="100%" border="0" cellpadding="16" cellspacing="8" bgcolor="#eef4f4">
+          <tr>
+            <td width="20%" valign="top"><b>Informasi</b><p><a href="beranda.html">Tentang Kami</a></p></td>
+            <td width="20%" valign="top"><b>Layanan</b><p><a href="unggah-resep.html">Unggah Resep</a></p></td>
+            <td width="20%" valign="top"><b>Bantuan</b><p><a href="lupa-password.html">Bantuan Akun</a></p></td>
+            <td width="20%" valign="top"><b>Hubungi Kami</b><p>Apotek Anugerah Husada</p></td>
+            <td width="20%" valign="top"><b>Izin Resmi</b><p>Apotek Anugerah Husada</p></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

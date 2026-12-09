@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unggah Resep | Apotek Anugerah Husada</title>
+</head>
+<body class="app-page prescription-page">
+  <header>
+    <p><a href="beranda.html"><b>&#127807; Apotek Anugerah Husada</b></a></p>
+    <nav class="site-nav" aria-label="Navigasi utama">
+              <a href="beranda.html">Beranda</a>
+              <a href="produk.html">Kategori</a>
+              <a href="unggah-resep.html" aria-current="page">Unggah Resep</a>
+              <a href="keranjang.html">&#128722; Keranjang</a>
+              <a href="login.html">Login</a>
+            </nav>
+  </header>
+
+  <main class="prescription-page__main">
+    <h1>Tebus Resep Dokter dengan Mudah</h1>
+    <div class="prescription-page__layout">
+      <section class="prescription-upload">
+        <p class="prescription-upload__intro">Unggah foto resep dokter yang jelas dan mudah dibaca.</p>
+        <form action="#" method="post" enctype="multipart/form-data">
+          <label class="prescription-dropzone" for="prescription-file">
+            <span class="prescription-dropzone__icon" aria-hidden="true">&#128196;</span>
+            <strong>Seret dan jatuhkan foto resep Anda di sini</strong>
+            <span>Klik untuk mengunggah</span>
+            <small>Format JPG, PNG, WEBP, atau PDF</small>
+            <input id="prescription-file" name="resep" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" required>
+          </label>
+          <ol class="prescription-steps">
+            <li>Pastikan foto resep jelas dan terbaca.</li>
+            <li>Resep akan diverifikasi oleh apoteker kami.</li>
+            <li>Pesanan diproses setelah resep berhasil diverifikasi.</li>
+          </ol>
+          <button class="prescription-submit" type="submit">Kirim Resep</button>
+        </form>
+      </section>
+
+      <aside class="prescription-faq" aria-labelledby="prescription-faq-title">
+        <h2 id="prescription-faq-title">FAQ Resep</h2>
+        <details>
+          <summary>Bagaimana cara mengunggah resep?</summary>
+          <p>Klik area unggah, pilih foto atau PDF resep dari perangkat Anda, lalu tekan Kirim Resep.</p>
+        </details>
+        <details>
+          <summary>Bagaimana agar resep mudah diverifikasi?</summary>
+          <p>Pastikan nama pasien, nama dokter, tanggal, dan tulisan pada resep terlihat jelas.</p>
+        </details>
+        <details>
+          <summary>Kapan pesanan diproses?</summary>
+          <p>Apoteker akan memeriksa resep terlebih dahulu. Pesanan diproses setelah verifikasi berhasil.</p>
+        </details>
+        <details>
+          <summary>Format file apa yang didukung?</summary>
+          <p>Anda dapat memilih gambar JPG, PNG, WEBP, atau dokumen PDF.</p>
+        </details>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <p><b>Apotek Anugerah Husada</b></p>
+    <p>Mitra kesehatan Anda, setiap hari.</p>
+    <p><a href="beranda.html">Kembali ke Beranda</a></p>
+  </footer>
+</body>
+</html>

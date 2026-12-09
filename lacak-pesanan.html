@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lacak Pesanan | Apotek Anugerah Husada</title>
+</head>
+<body class="app-page order-tracking-page">
+  <header>
+    <p><a href="beranda.html"><b>&#127807; Apotek Anugerah Husada</b></a></p>
+    <nav class="site-nav" aria-label="Navigasi utama">
+              <a href="beranda.html">Beranda</a>
+              <a href="produk.html">Kategori</a>
+              <a href="unggah-resep.html">Unggah Resep</a>
+              <a href="keranjang.html" aria-current="page">&#128722; Keranjang</a>
+              <a href="login.html">Login</a>
+            </nav>
+  </header>
+
+  <main class="order-tracking-page__main">
+    <h1>Lacak Pesanan <span>#INV-12345</span></h1>
+
+    <section class="order-progress-card" aria-label="Status pesanan">
+      <ol class="order-progress">
+        <li class="order-progress__step is-complete">
+          <span class="order-progress__marker" aria-hidden="true">&#10003;</span>
+          <span>Pesanan Dibuat</span>
+        </li>
+        <li class="order-progress__step is-current" aria-current="step">
+          <span class="order-progress__marker" aria-hidden="true"></span>
+          <span>Diverifikasi Apoteker</span>
+        </li>
+        <li class="order-progress__step">
+          <span class="order-progress__marker" aria-hidden="true"></span>
+          <span>Sedang Disiapkan</span>
+        </li>
+        <li class="order-progress__step">
+          <span class="order-progress__marker" aria-hidden="true"></span>
+          <span>Dalam Pengiriman</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="order-shipping" aria-labelledby="shipping-title">
+      <h2 id="shipping-title">Detail Pengiriman</h2>
+      <p><strong>Alamat:</strong> Jl. Melati No. 12, Bandung, Jawa Barat</p>
+      <p><strong>Kurir:</strong> AnterAja (Instan)</p>
+    </section>
+
+    <section class="order-items" aria-labelledby="order-items-title">
+      <h2 id="order-items-title">Rincian Pesanan</h2>
+      <ul>
+        <li class="order-item">
+          <img src="gambar/produk/vitamin/vitaminc.jpg" alt="Vitamin C 500 mg">
+          <div>
+            <h3>Vitamin C 500 mg</h3>
+            <p class="order-item__price">Rp 10.000</p>
+            <p>Jumlah: 1</p>
+          </div>
+        </li>
+        <li class="order-item">
+          <img src="gambar/produk/obat_antibiotik/amoxicillin.jpg" alt="Amoxicillin 500 mg">
+          <div>
+            <h3>Amoxicillin 500 mg <span>(Resep)</span></h3>
+            <p class="order-item__price">Rp 15.000</p>
+            <p>Jumlah: 1</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <p class="order-tracking-actions">
+      <a href="produk.html">Kembali ke Katalog Produk</a>
+    </p>
+  </main>
+
+  <footer>
+    <p><b>Apotek Anugerah Husada</b></p>
+    <p>Mitra kesehatan Anda, setiap hari.</p>
+  </footer>
+</body>
+</html>

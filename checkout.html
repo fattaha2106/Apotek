@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | Apotek Anugerah Husada</title>
+  <script src="js/cart.js" defer></script>
+</head>
+<body class="app-page" bgcolor="#e8eeee">
+  <table width="96%" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff">
+    <tr><td>
+      <table width="100%" border="0" cellpadding="14" cellspacing="0" bgcolor="#ffffff">
+        <tr>
+          <td width="38%"><a href="beranda.html"><font color="#258469"><b>&#127807; Apotek<br>&nbsp;&nbsp;&nbsp;Anugerah Husada</b></font></a></td>
+          <td align="right"><nav class="site-nav" aria-label="Navigasi utama">
+              <a href="beranda.html">Beranda</a>
+              <a href="produk.html">Kategori</a>
+              <a href="unggah-resep.html">Unggah Resep</a>
+              <a href="keranjang.html" aria-current="page">&#128722; Keranjang</a>
+              <a href="login.html">Login</a>
+            </nav></td>
+        </tr>
+      </table>
+    </td></tr>
+    <tr><td>
+      <table width="94%" align="center" border="0" cellpadding="16" cellspacing="10" bgcolor="#f5fbfa">
+        <tr><td colspan="2"><p><a href="keranjang.html">&larr; Kembali ke Keranjang</a></p><h1>Checkout</h1><p class="static-note">Periksa ringkasan pesanan sebelum konfirmasi.</p></td></tr>
+        <tr>
+          <td width="62%" valign="top">
+            <table width="100%" border="1" bordercolor="#e0e8e5" cellpadding="14" cellspacing="0" bgcolor="#ffffff">
+              <tr><td>
+                <h2>Informasi Pengiriman</h2>
+                <form id="checkout-form" class="checkout-form" action="pesanan-selesai.html" method="post">
+                  <p><label for="nama">Nama Lengkap</label><br><input id="nama" name="nama" type="text" size="48" required autocomplete="name"></p>
+                  <p><label for="telepon">Nomor Telepon</label><br><input id="telepon" name="telepon" type="tel" size="48" required autocomplete="tel"></p>
+                  <p><label for="email">Email</label><br><input id="email" name="email" type="email" size="48" autocomplete="email"></p>
+                  <p><label for="alamat">Alamat Lengkap</label><br><textarea id="alamat" name="alamat" rows="4" cols="48" required autocomplete="street-address"></textarea></p>
+                  <h2>Metode Pembayaran</h2>
+                  <p><label><input type="radio" name="pembayaran" value="Transfer Bank" required> Transfer Bank</label></p>
+                  <p><label><input type="radio" name="pembayaran" value="Bayar di Tempat (COD)"> Bayar di Tempat (COD)</label></p>
+                  <p><button id="submit-order" type="submit">Konfirmasi Pesanan</button></p>
+                </form>
+              </td></tr>
+            </table>
+          </td>
+          <td width="38%" valign="top">
+            <table width="100%" border="1" bordercolor="#e0e8e5" cellpadding="12" cellspacing="0" bgcolor="#ffffff">
+              <thead><tr><td colspan="2"><h2>Ringkasan Pesanan</h2></td></tr></thead>
+              <tbody id="checkout-items"><tr><td colspan="2">Keranjang sedang dimuat...</td></tr></tbody>
+              <tfoot>
+                <tr><td>Subtotal</td><td align="right"><span id="checkout-subtotal">Rp 0</span></td></tr>
+                <tr><td>Biaya Kirim</td><td align="right"><span id="checkout-shipping">Rp 0</span></td></tr>
+                <tr bgcolor="#e8f4ef"><td><b>Total Tagihan</b></td><td align="right"><b id="checkout-total">Rp 0</b></td></tr>
+              </tfoot>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td></tr>
+    <tr><td><table width="100%" border="0" cellpadding="16" cellspacing="8" bgcolor="#eef4f4"><tr><td><b>Apotek Anugerah Husada</b><p>Mitra kesehatan Anda, setiap hari.</p></td></tr></table></td></tr>
+  </table>
+</body>
+</html>

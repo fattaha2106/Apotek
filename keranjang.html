@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keranjang Belanja | Apotek Anugerah Husada</title>
+  <script src="js/cart.js" defer></script>
+</head>
+<body class="app-page" bgcolor="#e8eeee">
+  <table width="96%" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff">
+    <tr><td>
+      <table width="100%" border="0" cellpadding="14" cellspacing="0" bgcolor="#ffffff">
+        <tr>
+          <td width="38%"><a href="beranda.html"><font color="#258469"><b>&#127807; Apotek<br>&nbsp;&nbsp;&nbsp;Anugerah Husada</b></font></a></td>
+          <td align="right"><nav class="site-nav" aria-label="Navigasi utama">
+              <a href="beranda.html">Beranda</a>
+              <a href="produk.html">Kategori</a>
+              <a href="unggah-resep.html">Unggah Resep</a>
+              <a href="keranjang.html" aria-current="page">&#128722; Keranjang</a>
+              <a href="login.html">Login</a>
+            </nav></td>
+        </tr>
+      </table>
+    </td></tr>
+    <tr><td>
+      <table width="94%" align="center" border="0" cellpadding="16" cellspacing="10" bgcolor="#f5fbfa">
+        <tr><td colspan="2"><h1>Keranjang Belanja</h1><p class="static-note">Atur jumlah barang atau hapus produk dari keranjang.</p></td></tr>
+        <tr>
+          <td width="68%" valign="top">
+            <table width="100%" border="1" bordercolor="#e0e8e5" cellpadding="10" cellspacing="0" bgcolor="#ffffff">
+              <thead><tr bgcolor="#e8f4ef"><th align="left">Produk</th><th>Harga</th><th>Jumlah</th><th>Subtotal</th></tr></thead>
+              <tbody id="cart-items"><tr><td colspan="4" align="center">Keranjang sedang dimuat...</td></tr></tbody>
+            </table>
+            <p><a href="produk.html">&larr; Lanjut Belanja</a></p>
+          </td>
+          <td width="32%" valign="top">
+            <table width="100%" border="1" bordercolor="#e0e8e5" cellpadding="12" cellspacing="0" bgcolor="#ffffff">
+              <tr><td colspan="2"><h2>Ringkasan Belanja</h2></td></tr>
+              <tr><td>Jumlah barang</td><td align="right"><span id="cart-count">0</span></td></tr>
+              <tr><td>Subtotal</td><td align="right"><span id="cart-subtotal">Rp 0</span></td></tr>
+              <tr><td>Biaya Kirim</td><td align="right"><span id="cart-shipping">Rp 0</span></td></tr>
+              <tr bgcolor="#e8f4ef"><td><b>Total Tagihan</b></td><td align="right"><b id="cart-total">Rp 0</b></td></tr>
+              <tr id="cart-checkout-row"><td colspan="2" align="center" bgcolor="#39876e"><a id="checkout-link" href="checkout.html"><font color="#ffffff"><b>Lanjut ke Checkout</b></font></a></td></tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td></tr>
+    <tr><td><table width="100%" border="0" cellpadding="16" cellspacing="8" bgcolor="#eef4f4"><tr><td><b>Apotek Anugerah Husada</b><p>Mitra kesehatan Anda, setiap hari.</p></td></tr></table></td></tr>
+  </table>
+</body>
+</html>
